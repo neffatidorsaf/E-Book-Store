@@ -1,0 +1,24 @@
+# Navigate to project root
+Set-Location "D:\DOTNET\ProjetDotnet - Copie\ProjetDotnet - Copie"
+
+# Create .gitignore file with proper content
+@'
+# .NET build artifacts
+bin/
+obj/
+.vs/
+
+# Frontend build and dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Log files
+*.log
+
+# Visual Studio user files
+*.user
+*.suo
+
+# IDE files
+.vscode/
+'@ | Out-File -FilePath ".gitignore" -Encoding UTF8
